@@ -37,7 +37,7 @@ Mitigation: Use the REST Bridge when no dedicated MQTT credential exists. <br>
 **Other Properties Related to Output:** [Requires Python 3.8+ or Node.js 18+ and platform credentials.] <br>
 
 ## Skill Version(s): <br>
-2.0.1 (source: server release metadata and artifact _meta.json) <br>
+2.0.2 (source: server release metadata and artifact _meta.json) <br>
 
 ## Ethical Considerations: <br>
 Users should evaluate whether this skill is appropriate for their environment, review any generated or modified files before relying on them, and apply their organization's safety, security, and compliance requirements before deployment. <br>
