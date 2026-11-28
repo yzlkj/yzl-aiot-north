@@ -1,5 +1,10 @@
 # 更新日志
 
+## v2.0.1 (2026-11-29) — 补充安装来源
+
+- 📥 新增「安装来源」：ClawHub / Gitee / GitHub 与仓库坐标。
+- ℹ️ 接口与行为不变。
+
 ## v2.0.0 (2026-11-27) — 自带接口库
 
 - 🧰 新增 `lib/north_client.py`（标准库）与 `lib/north_client.mjs`（原生 fetch），覆盖全部北向 REST 接口
